@@ -1,0 +1,53 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# RStudio files
+.Rproj.user/
+*.Rproj
+
+# Environment variables and credentials
+.Renviron
+.Rprofile
+.env
+.env.*
+.httr-oauth
+
+# Kaggle datasets - ignore contents except documentation
+house-prices-advanced-regression-techniques/*
+!house-prices-advanced-regression-techniques/README.md
+!house-prices-advanced-regression-techniques/.gitkeep
+
+# Raw datasets
+train.csv
+test.csv
+sample_submission.csv
+
+# Generated regression models
+*.rds
+*.RDS
+
+# Kaggle submission files
+Kaggle_Submissions/
+submission_*.csv
+*_submission.csv
+
+# Shiny deployment configuration
+rsconnect/
+
+# R Markdown cache and intermediate files
+*_cache/
+*_files/
+*.knit.md
+*.utf8.md
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
