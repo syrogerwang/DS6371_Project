@@ -53,8 +53,6 @@ Thumbs.db
 desktop.ini
 
 # Generated reports and documents
-*.pdf
-*.PDF
 *.html
 *.HTML
 *.htm
